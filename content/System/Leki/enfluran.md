@@ -44,10 +44,6 @@ Mechanizm działania enfluranu jest wielomodalny
 
 - hamowanie receptorów NMDA (Badania z 1991 i 2000 roku niewymienione w ChEMBL)
 
-
-
-## Wskazania
-
 ## Działania niepożądane
 
 - Padaczka jako przeciwwskazanie, ponieważ enfluran może powodować przy głębokim znieczuleniu objawy drgawkowe. 
