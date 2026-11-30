@@ -2,6 +2,7 @@
 title: "Enfluran"
 tags:
   - lek
+done: 2026-11-29
 ---
 
 > [!info] Szybkie fakty
